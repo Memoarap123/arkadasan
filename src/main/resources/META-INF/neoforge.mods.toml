@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="arkadaslan"
+version="0.1.0"
+displayName="ArkadasLAN"
+description="Sunucu portunu otomatik açar, adresi gösterir ve internet kullanımını sınırlar."
+
+[[dependencies.arkadaslan]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.arkadaslan]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
